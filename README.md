@@ -24,6 +24,10 @@ This page is the show-and-tell: the result and the numbers, not the recipe.
 Cross-check: our local (cut-down) version against the cloud full-size model — correlation **0.9943**
 (1.0000 at all mid-song checkpoints; only near-silent edges differ).
 
+For context: the author's original, full-size Mel-Band Roformer could not run on this laptop.
+On CPU, a 3-minute song had only reached 24% after 33 minutes — an estimated 2 h 17 min
+for one song. That is why a cut-down local build exists at all.
+
 ## What these numbers mean
 
 - A three-minute song comes out in under a minute — it runs **4–5× faster than real time**.
