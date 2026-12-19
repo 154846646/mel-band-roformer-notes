@@ -16,6 +16,9 @@ pipeline; the instrumental is kept for the mix.
 | a 217 s song | **49 s** (4.4× real time) |
 | same song, CPU baseline | 169 s |
 
+Cross-check: our local (cut-down) version against the cloud full-size model — correlation **0.9943**
+(1.0000 at all mid-song checkpoints; only near-silent edges differ).
+
 ## What this repository does NOT include
 
 No model files, no code, no configs, no audio samples — and deliberately **no setup
